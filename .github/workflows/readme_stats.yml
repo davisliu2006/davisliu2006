@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{github.repository_owner}}&layout=donut&theme=city_lights&exclude_repo=Boilerplate
+          options: username=${{github.repository_owner}}&theme=city_lights&layout=compact&exclude_repo=Boilerplate&langs_count=8
           path: stats/top-langs.svg
           token: ${{secrets.GITHUB_TOKEN}}
 
@@ -27,7 +27,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{github.repository_owner}}&show_icons=true&theme=city_lights&hide_rank=true
+          options: username=${{github.repository_owner}}&theme=city_lights&show_icons=true&hide_rank=true
           path: stats/stats.svg
           token: ${{secrets.GITHUB_TOKEN}}
 
