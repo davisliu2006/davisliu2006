@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{github.repository_owner}}&theme=city_lights&layout=compact&exclude_repo=Boilerplate&langs_count=8
+          options: username=${{github.repository_owner}}&theme=city_lights&layout=compact&langs_count=8&exclude_repo=Boilerplate,VEX_PROS_Template,DevSearch,Biology-Blog-Project
           path: stats/top-langs.svg
           token: ${{secrets.GITHUB_TOKEN}}
 
